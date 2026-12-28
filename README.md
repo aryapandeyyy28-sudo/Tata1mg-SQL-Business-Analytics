@@ -46,7 +46,7 @@ The project uses five interconnected relational tables:
 
 The following ER diagram represents the database structure and relationships between the five tables.
 
-![Database Data Model](images/data%20model.png)
+![Database Data Model](Tata1mg-SQL-Business-Analytics/images/data%20model.png)
 
 ## Business Questions & Analysis
 
